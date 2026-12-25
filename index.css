@@ -577,8 +577,149 @@ position: relative;
     left: 100px;
     font-weight: 400;
 }
-.img42{
+.img24{
     position: relative;
     left: 500px;
     bottom: 200px;
+}
+.section7{
+    width: 100%;
+    height: 700px;
+}
+.p42{
+    position: relative;
+    left: 400px;
+    font-size: 40px;
+    color: #1B3764;
+    top: 50px;
+}
+.img25{
+    position: relative;
+    left: 550px;
+    top: 50px;
+}
+.box2{
+    width: 200px;
+    height: 200px;
+    background-color: #F4F8FF;
+    position: relative;
+    top: 150px;
+    left: 100px;
+}
+.img26{
+    position: relative;
+    top: 10px;
+    left: 10px;
+    width: 20px;
+    height: 20px;
+}
+.p43{
+    position: relative;
+    left: 12px;
+    bottom: 12px;
+}
+.p44{
+    width: 100px;
+    height:80px;
+    color: #1B3764;
+    font-size: 17px;
+    position: relative;
+    left: 30px;
+    top: 30px;
+}
+.box3{
+    width: 200px;
+    height: 200px;
+    background-color: #F4F8FF;
+    position: relative;
+    bottom: 50px;
+    left: 320px;
+}
+.img27{
+    position: relative;
+    top: 10px;
+    left: 10px;
+    width: 20px;
+    height: 20px;
+}
+.p44{
+    position: relative;
+    left: 12px;
+    bottom: 32px;
+}
+.p45{
+    width: 100px;
+    height:80px;
+    color: #1B3764;
+    font-size: 17px;
+    position: relative;
+    left: 30px;
+    bottom: 40px;
+}
+.box4{
+    width: 200px;
+    height: 200px;
+    background-color: #F4F8FF;
+    position: relative;
+    left: 100px;
+    bottom: 20px;
+}
+.img28{
+    position: relative;
+    top: 10px;
+    left: 10px;
+    width: 20px;
+    height: 20px;
+}
+.p46{
+    position: relative;
+    left: 12px;
+    bottom: 12px;
+}
+.p47{
+    width: 100px;
+    height:80px;
+    color: #1B3764;
+    font-size: 17px;
+    position: relative;
+    left: 30px;
+    top: 30px;
+}
+.box5{
+    width: 200px;
+    height: 200px;
+    background-color: #F4F8FF;
+    position: relative;
+    bottom: 220px;
+    left: 320px;
+}
+.img29{
+    position: relative;
+    top: 10px;
+    left: 10px;
+    width: 20px;
+    height: 20px;
+}
+.p48{
+    position: relative;
+    left: 12px;
+    bottom: 12px;
+}
+.p49{
+    width: 100px;
+    height:80px;
+    color: #1B3764;
+    font-size: 17px;
+    position: relative;
+    left: 30px;
+    top: 30px;
+}
+.img31{
+    position: relative;
+    bottom: 700px;
+}
+.img30{
+    position: relative;
+    bottom: 680px;
+    left: 600px;
 }
