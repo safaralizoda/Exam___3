@@ -429,3 +429,114 @@ position: relative;
     bottom: 70px;
     left: 150px;
 }
+.section5{
+    width: 100%;
+    height: 500px;
+}
+.p31{
+    color: #1B3764;
+    position: relative;
+    left: 430px;
+    font-size: 50px;
+}
+.img18{
+    position: relative;
+    left:630px;
+    bottom: 80px;
+    width: 50px;
+}
+.img19{
+    position: relative;
+    top: 100px;
+}
+.img20{
+    position: relative;
+    top: 100px;
+    left: 100px;
+}
+.img21{
+    position: relative;
+    top: 100px;
+    left: 200px;
+}
+.img22{
+    position: relative;
+    top: 100px;
+    left: 300px;
+}
+.p32{
+    position: relative;
+    left: 90px;
+    top: 100px;
+    font-size: 20px;
+    color: #1B3764;
+}
+.p33{
+    position: relative;
+    left: 380px;
+    top: 100px;
+    font-size: 20px;
+    color: #1B3764;
+}
+.p34{
+    position: relative;
+    left: 700px;
+    top: 78px;
+    font-size: 20px;
+    color: #1B3764;
+}
+.p35{
+    position: relative;
+    left: 990px;
+    top: 58px;
+    font-size: 20px;
+    color: #1B3764;
+}
+.p36{
+    width: 100px;
+    height: 100px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    text-align: center;
+    color: #969AA0;
+    position: relative;
+    left: 100px;
+    top: 50px;
+}
+.p37{
+    width: 100px;
+    height: 100px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    text-align: center;
+    color: #969AA0;
+    position: relative;
+    left: 385px;
+    bottom: 30px;
+}
+.p38{
+    width: 100px;
+    height: 100px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    text-align: center;
+    color: #969AA0;
+    position: relative;
+    left: 685px;
+    bottom: 130px;
+}
+.p39{
+    width: 100px;
+    height: 100px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    text-align: center;
+    color: #969AA0;
+    position: relative;
+    left: 990px;
+    bottom: 230px;
+}
