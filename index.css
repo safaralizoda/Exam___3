@@ -192,7 +192,7 @@ position: relative;
 }
 .section3{
     width: 100%;
-    height: 500px;
+    height: 700px;
 }
 .p14{
     font-size: 50px;
@@ -317,4 +317,115 @@ position: relative;
     left: 1000px;
     bottom: 935px;
     border: 1px solid #FFCA42;
+}
+.section4{
+    width: 100%;
+    height: 800px;
+}
+.img14{
+    position: relative;
+    left: 90px;
+    top: 20px;
+}
+.img15{
+    position: relative;
+    right: 500px;
+}
+.p23{
+    position: relative;
+    bottom: 600px;
+    left: 700px;
+    color: #1B3764;
+    font-size: 50px;
+}
+.img16{
+    position: relative;
+    bottom: 600px;
+    left: 700px;
+    width: 50px;
+}
+.p24{
+    position: relative;
+    bottom: 550px;
+    width: 400px;
+    height: 300px;
+    left: 700px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #969AA0;
+}
+.p25{
+    font-size: 60px;
+    position: relative;
+    color: #1B3764;
+    bottom: 650px;
+    left: 700px;
+}
+.p26{
+    font-size: 60px;
+    position: relative;
+    color: #1B3764;
+    bottom: 740px;
+    left: 850px;
+}
+.p27{
+    font-size: 60px;
+    position: relative;
+    color: #1B3764;
+    bottom: 830px;
+    left: 1010px;
+}
+.pp1{
+    position: relative;
+    bottom: 630px;
+    left: 670px;
+    color: #969AA0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.pp2{
+    position: relative;
+    bottom: 717px;
+    left: 840px;
+    color: #969AA0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.pp3{
+    position: relative;
+    bottom: 807px;
+    left: 1000px;
+    color: #969AA0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.box1{
+    width: 400px;
+    height: 120px;
+    background-color: #1B3764;
+    position: relative;
+    bottom: 750px;
+    left: 700px;
+
+}
+.img17{
+    width: 120px;
+    height: 110px;
+    position: relative;
+    left: 5px;
+    top: 5px;
+}
+.p28{
+    color: #FFCA42;
+    position: relative;
+    bottom: 100px;
+    left: 150px;
+}
+.p29{
+    color: #B4C7E7;
+    position: relative;
+    bottom: 80px;
+    left: 150px;
+}
+.p30{
+    color: #B4C7E7;
+    position: relative;
+    bottom: 70px;
+    left: 150px;
 }
